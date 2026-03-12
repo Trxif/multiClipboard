@@ -1,0 +1,6 @@
+# pip install clipboard
+# pip install pyperclip
+Ma kasutan pyperclip cuz better
+#!!! AI-lt küsima --> see colorful powershellis gone.
+terminalis runnida code: py main.py --> main.py teeb thonny lahti koos main.py koodiga kuidagi.
+
